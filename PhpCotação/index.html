@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotação de Moedas Estrangeiras</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <main class="container">
+        <header>
+            <h1>Conversor Profissional</h1>
+            <p>Cotações atuais em tempo real</p>
+        </header>
+
+        <form id="conversor-form">
+            <div class="input-group">
+                <label for="valor reais ">Digite o Valor (R$)</label>
+                <input type="text" id="valor reais" name="valor reais " placeholder="R$0,00" autocomplete="off"
+                    required>
+            </div>
+            <div class="input-group">
+                <label for="Moeda-Destino">Selecione a Moeda:</label>
+                <select name="Moeda-Destino" id="Moeda-Destino">
+                    <option value="USD"> DOLAR AMERICANO (USD)</option>
+                    <option value="EUR">EURO (EUR)</option>
+                    <option value="BGP">LIBRA ESTERLINA (GBP)</option>
+                    <option value="BTC">BITCOIN (BTC)</option>
+                    <option value="JPY">IENE JAPONES (JPY)</option>
+                </select>
+            </div>
+            <button type="submit" id="btn-converter">Atualizar Conversão</button>
+
+        </form>
+        <section class="painel-resultados">
+            <div class="result-item">
+                <span class="label-titulo"> Cotação do dia (1 unidade):</span>
+                <strong id= "label-cotacao" class="valor">R$ 0,00 </strong>
+            </div>
+            <hr>
+            <div class="result-item">
+                <span class="label-titulo">Conversão real para estrangeira </span>
+                <strong id="label-para-estrangeira" class="valor">--</strong>
+            </div>
+        </section>
+        <footer>
+            <small>&copy; 2026 Fonte: AwesomeApi Economia - DEV.: Seu nome</small>
+        </footer>
+    </main>
+</body>
+<script> scr = "./js/script.js"</script>
+
+</html>
